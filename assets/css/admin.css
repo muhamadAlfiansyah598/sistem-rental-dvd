@@ -1,0 +1,73 @@
+/* Admin custom styles */
+body { font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+.sidebar { box-shadow: inset -6px 0 12px rgba(0,0,0,0.15); }
+.stat-card { box-shadow: 0 6px 18px rgba(0,0,0,0.08); }
+.stat-card .stat-icon { font-size: 2.2rem; opacity: 0.9; }
+.badge { font-weight: 600; }
+.content { padding-bottom: 40px; }
+/* Avatar */
+.avatar-img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border: 3px solid #fff;
+    background-color: #dee2e6;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    /* Prevent subtle movement/animation on the welcome avatar */
+    transition: none !important;
+    transform: none !important;
+    will-change: auto !important;
+    backface-visibility: hidden;
+    display: inline-block;
+    text-align: center;
+    line-height: 120px;
+    font-weight: 600;
+    color: #6c757d;
+}
+.avatar-img img { transition: none !important; display: block; width: 100%; height: 100%; object-fit: cover; }
+
+/* Make cards slightly pop on load */
+.animate-pop { transform: translateY(6px); opacity: 0; animation: popIn 0.6s ease forwards; }
+@keyframes popIn { to { transform: translateY(0); opacity: 1; } }
+
+/* Print styles for reports */
+@media print {
+    .sidebar, .no-print, .btn { display: none !important; }
+    body { background: #fff !important; }
+    .content { padding: 0 !important; }
+    .card { border: 1px solid #ddd !important; box-shadow: none !important; }
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+    .sidebar { position: relative; min-height: auto; }
+}
+
+/* Stabilize DVD grid and respect user's motion preferences */
+.dvd-card { transition: transform 0.2s ease, box-shadow 0.2s ease; }
+.dvd-card:hover { transform: translateY(-3px); box-shadow: 0 8px 18px rgba(0,0,0,0.08); }
+.dvd-img { min-height: 300px; height: 300px; width: 100%; object-fit: cover; }
+
+@media (max-width: 576px) {
+    .dvd-card:hover { transform: none; box-shadow: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .animate-pop, .dvd-card, .page-fade-in { transition: none !important; animation: none !important; transform: none !important; }
+}
+
+/* Clickable image styles */
+.clickable-image, .clickable-card { cursor: zoom-in; transition: transform 0.12s ease, box-shadow 0.12s ease; }
+.clickable-image:hover, .clickable-card:hover { transform: scale(1.02); box-shadow: 0 8px 20px rgba(0,0,0,0.08); }
+.clickable-image:active { transform: scale(0.995); }
+.modal-body-scrollable { max-height: 65vh; overflow-y: auto; }
+
+/* Slightly reduce backdrop darkness and stabilize z-index to ensure modal sits above sidebar */
+.modal-backdrop.show { opacity: 0.35 !important; }
+.modal { z-index: 1060; }
+.modal-backdrop { z-index: 1050; }
+
+/* Slight transform easing for modal entry to reduce perceived jump */
+.modal.fade .modal-dialog { transition: transform 0.18s ease-out; transform: translateY(-5px); }
+.modal.show .modal-dialog { transform: translateY(0); }
+

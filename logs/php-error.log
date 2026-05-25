@@ -1,0 +1,515 @@
+[20-Dec-2025 13:10:47 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\sistem_rental_dvd\admin\edit_user.php on line 72
+[20-Dec-2025 13:10:47 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\sistem_rental_dvd\admin\edit_user.php on line 76
+[20-Dec-2025 13:11:11 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\sistem_rental_dvd\admin\edit_dvd.php on line 104
+[20-Dec-2025 13:16:19 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\sistem_rental_dvd\profile.php on line 155
+[20-Dec-2025 13:16:19 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\sistem_rental_dvd\profile.php on line 159
+[20-Dec-2025 13:16:20 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\sistem_rental_dvd\profile.php on line 155
+[20-Dec-2025 13:16:20 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\sistem_rental_dvd\profile.php on line 159
+[20-Dec-2025 13:16:59 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\sistem_rental_dvd\profile.php on line 155
+[20-Dec-2025 13:16:59 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\sistem_rental_dvd\profile.php on line 159
+[20-Dec-2025 13:21:16 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\sistem_rental_dvd\profile.php on line 155
+[20-Dec-2025 13:21:16 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\sistem_rental_dvd\profile.php on line 159
+[20-Dec-2025 13:21:21 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\sistem_rental_dvd\profile.php on line 155
+[20-Dec-2025 13:21:21 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\sistem_rental_dvd\profile.php on line 159
+[20-Dec-2025 13:21:26 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\sistem_rental_dvd\profile.php on line 155
+[20-Dec-2025 13:21:26 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\sistem_rental_dvd\profile.php on line 159
+[20-Dec-2025 13:21:28 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\sistem_rental_dvd\profile.php on line 155
+[20-Dec-2025 13:21:28 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\sistem_rental_dvd\profile.php on line 159
+[20-Dec-2025 13:21:48 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\sistem_rental_dvd\profile.php on line 155
+[20-Dec-2025 13:21:48 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\sistem_rental_dvd\profile.php on line 159
+[20-Dec-2025 13:22:44 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\sistem_rental_dvd\admin\edit_user.php on line 72
+[20-Dec-2025 13:22:44 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\sistem_rental_dvd\admin\edit_user.php on line 76
+[20-Dec-2025 13:22:47 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\sistem_rental_dvd\profile.php on line 155
+[20-Dec-2025 13:22:47 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\sistem_rental_dvd\profile.php on line 159
+[21-Dec-2025 02:59:49 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Cannot delete or update a parent row: a foreign key constraint fails (`rental_dvd`.`rentals`, CONSTRAINT `rentals_ibfk_2` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`)) in C:\xampp\htdocs\sistem_rental_dvd\admin\manage_users.php:14
+Stack trace:
+#0 C:\xampp\htdocs\sistem_rental_dvd\admin\manage_users.php(14): mysqli_stmt_execute(Object(mysqli_stmt))
+#1 {main}
+  thrown in C:\xampp\htdocs\sistem_rental_dvd\admin\manage_users.php on line 14
+[21-Dec-2025 13:22:32 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Cannot delete or update a parent row: a foreign key constraint fails (`rental_dvd`.`rentals`, CONSTRAINT `rentals_ibfk_2` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`)) in C:\xampp\htdocs\sistem_rental_dvd\admin\manage_users.php:14
+Stack trace:
+#0 C:\xampp\htdocs\sistem_rental_dvd\admin\manage_users.php(14): mysqli_stmt_execute(Object(mysqli_stmt))
+#1 {main}
+  thrown in C:\xampp\htdocs\sistem_rental_dvd\admin\manage_users.php on line 14
+[23-Dec-2025 10:11:29 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\sistem_rental_dvd\admin\edit_dvd.php on line 124
+[09-Mar-2026 17:32:52 Europe/Berlin] PHP Warning:  Undefined array key "avatar" in C:\xampp\htdocs\sistem_rental_dvd\karyawan\dashboard.php on line 33
+[09-Mar-2026 17:32:55 Europe/Berlin] PHP Warning:  Undefined array key "avatar" in C:\xampp\htdocs\sistem_rental_dvd\karyawan\dashboard.php on line 33
+[09-Mar-2026 17:32:58 Europe/Berlin] PHP Warning:  Undefined array key "avatar" in C:\xampp\htdocs\sistem_rental_dvd\karyawan\dashboard.php on line 33
+[12-Mar-2026 05:26:55 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:26:55 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:26:55 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:26:55 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:26:55 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:26:55 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:26:55 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:26:55 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:26:55 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:26:55 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:26:55 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:26:55 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:26:55 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:26:55 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:26:55 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:26:55 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:26:55 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:26:55 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:26:55 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:26:55 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:26:56 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:26:56 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:26:56 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:26:56 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:26:56 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:26:56 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:26:56 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:26:56 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:26:56 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:26:56 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:26:56 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:26:57 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:26:57 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:26:57 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:26:57 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:26:57 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:26:57 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:26:57 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:26:57 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:26:57 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:05 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:05 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:05 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:05 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:05 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:05 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:05 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:05 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:05 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:05 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:05 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:05 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:05 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:05 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:05 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:05 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:05 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:05 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:05 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:05 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:06 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:06 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:06 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:06 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:06 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:06 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:06 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:06 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:06 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:06 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:06 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:06 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:07 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:07 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:07 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:07 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:07 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:07 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:07 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:07 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:08 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:08 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:08 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:08 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:08 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:08 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:08 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:08 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:08 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:08 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:08 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:08 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:08 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:08 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:08 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:08 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:08 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:08 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:08 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:08 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:08 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:08 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:08 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:08 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:08 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:08 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:08 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:08 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:08 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:08 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:08 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:08 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:08 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:08 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:08 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:08 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:08 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:08 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:08 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:08 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:13 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:13 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:13 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:13 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:13 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:13 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:13 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:13 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:13 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:13 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:13 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:13 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:13 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:13 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:13 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:14 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:14 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:14 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:14 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:14 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:19 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:19 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:20 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:20 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:20 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:20 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:20 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:20 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:20 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:20 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:20 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:20 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:20 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:20 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:20 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:20 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:20 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:20 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:20 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:21 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:21 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:21 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:21 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:21 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:21 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:21 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:21 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:21 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:21 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:21 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:21 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:21 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:21 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:21 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:21 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:21 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:21 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:21 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:21 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:21 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:21 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:21 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:21 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:21 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:21 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:21 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:21 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:21 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:21 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:21 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:21 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:21 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:21 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:22 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:22 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:22 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:22 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:22 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:22 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:23 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:23 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:23 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:23 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:23 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:23 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:23 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:23 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:23 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:23 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:23 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:23 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:23 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:23 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:23 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:23 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:23 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:23 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:23 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:23 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:25 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:25 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:25 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:25 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:25 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:25 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:25 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:25 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:25 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:25 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:25 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:25 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:25 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:25 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:25 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:25 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:25 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:26 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:26 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:26 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:26 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:26 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:26 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:26 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:26 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:26 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:26 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:26 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:26 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:26 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:26 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:26 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:26 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:26 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:26 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:26 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:26 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:26 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:26 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:26 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:26 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:26 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:26 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:26 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:26 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:26 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:26 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:26 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:26 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:26 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:29 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:29 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:29 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:29 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:29 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:29 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:29 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:29 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:29 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:29 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:29 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:29 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:29 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:29 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:29 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:29 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:29 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:29 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:29 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:29 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:29 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:29 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:29 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:29 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:29 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:29 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:29 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:29 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:29 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:29 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:29 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:29 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:29 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:29 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:29 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:29 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:29 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:29 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:29 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:29 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:29 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:29 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:29 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:29 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:29 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:34 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:34 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:34 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:34 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:34 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:34 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:34 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:34 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:34 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:34 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:34 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:34 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:34 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:34 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:34 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:34 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:34 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:34 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:34 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:34 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:44 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:44 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:44 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:44 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:44 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:44 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:44 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:44 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:44 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:44 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:44 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:44 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:44 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:44 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:44 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:44 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:44 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:44 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:44 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:44 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:44 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:44 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:44 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:44 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:44 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:44 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:44 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:44 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:44 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:44 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:44 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:44 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:44 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:44 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:44 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:44 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:45 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:45 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:45 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:45 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:45 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:45 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 05:27:45 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[12-Mar-2026 05:27:45 Europe/Berlin] PHP Warning:  Undefined array key "role" in C:\xampp\htdocs\sistem_rental_dvd\login.php on line 6
+[12-Mar-2026 07:17:15 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function sendEmailNotification() in C:\xampp\htdocs\sistem_rental_dvd\user\rent.php:106
+Stack trace:
+#0 C:\xampp\htdocs\sistem_rental_dvd\user\rent.php(140): sendRentalNotification('fial4571@gmail....', 'duda', 'Big Hero 6', '2026-03-12', '2026-03-15', 75000.0, 3, 'dana')
+#1 {main}
+  thrown in C:\xampp\htdocs\sistem_rental_dvd\user\rent.php on line 106
+[12-Mar-2026 07:23:43 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function sendEmailNotification() in C:\xampp\htdocs\sistem_rental_dvd\user\rent.php:104
+Stack trace:
+#0 C:\xampp\htdocs\sistem_rental_dvd\user\rent.php(138): sendRentalNotification('fial4571@gmail....', 'duda', 'Big Hero 6', '2026-03-12', '2026-03-15', 75000.0, 3, 'dana')
+#1 {main}
+  thrown in C:\xampp\htdocs\sistem_rental_dvd\user\rent.php on line 104
+[12-Mar-2026 07:25:29 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function sendEmailNotification() in C:\xampp\htdocs\sistem_rental_dvd\user\rent.php:104
+Stack trace:
+#0 C:\xampp\htdocs\sistem_rental_dvd\user\rent.php(138): sendRentalNotification('fial4571@gmail....', 'duda', 'Big Hero 6', '2026-03-12', '2026-03-15', 75000.0, 3, 'dana')
+#1 {main}
+  thrown in C:\xampp\htdocs\sistem_rental_dvd\user\rent.php on line 104
+[12-Mar-2026 07:25:30 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function sendEmailNotification() in C:\xampp\htdocs\sistem_rental_dvd\user\rent.php:104
+Stack trace:
+#0 C:\xampp\htdocs\sistem_rental_dvd\user\rent.php(138): sendRentalNotification('fial4571@gmail....', 'duda', 'Big Hero 6', '2026-03-12', '2026-03-15', 75000.0, 3, 'dana')
+#1 {main}
+  thrown in C:\xampp\htdocs\sistem_rental_dvd\user\rent.php on line 104
+[12-Mar-2026 07:25:32 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function sendEmailNotification() in C:\xampp\htdocs\sistem_rental_dvd\user\rent.php:104
+Stack trace:
+#0 C:\xampp\htdocs\sistem_rental_dvd\user\rent.php(138): sendRentalNotification('fial4571@gmail....', 'duda', 'Big Hero 6', '2026-03-12', '2026-03-15', 75000.0, 3, 'dana')
+#1 {main}
+  thrown in C:\xampp\htdocs\sistem_rental_dvd\user\rent.php on line 104
+[12-Mar-2026 07:33:31 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function sendEmailNotification() in C:\xampp\htdocs\sistem_rental_dvd\user\rent.php:108
+Stack trace:
+#0 C:\xampp\htdocs\sistem_rental_dvd\user\rent.php(142): sendRentalNotification('fial4571@gmail....', 'duda', 'Avengers: Endga...', '2026-03-12', '2026-03-15', 45000.0, 3, 'dana')
+#1 {main}
+  thrown in C:\xampp\htdocs\sistem_rental_dvd\user\rent.php on line 108
+[12-Mar-2026 09:22:51 Europe/Berlin] PHP Fatal error:  Uncaught Error: Class "PHPMailer" not found in C:\xampp\htdocs\sistem_rental_dvd\user\rent.php:455
+Stack trace:
+#0 C:\xampp\htdocs\sistem_rental_dvd\user\rent.php(55): sendEmailBrevo('fial4571@gmail....', 'duda', 'Parasite', '2026-03-12', '2026-03-15', 36000.0, 3, 'dana')
+#1 {main}
+  thrown in C:\xampp\htdocs\sistem_rental_dvd\user\rent.php on line 455
+[12-Mar-2026 09:31:40 Europe/Berlin] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\xampp\htdocs\sistem_rental_dvd\inc\config.php:2) in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 76
+[12-Mar-2026 09:32:04 Europe/Berlin] PHP Warning:  Undefined array key "REQUEST_METHOD" in C:\xampp\htdocs\sistem_rental_dvd\user\rent.php on line 27
+[12-Mar-2026 09:32:04 Europe/Berlin] PHP Warning:  Undefined array key "REQUEST_URI" in C:\xampp\htdocs\sistem_rental_dvd\inc\admin_sidebar.php on line 5
+[12-Mar-2026 09:32:04 Europe/Berlin] PHP Deprecated:  parse_url(): Passing null to parameter #1 ($url) of type string is deprecated in C:\xampp\htdocs\sistem_rental_dvd\inc\admin_sidebar.php on line 5
+[12-Mar-2026 09:35:48 Europe/Berlin] PHP Warning:  Undefined array key "REQUEST_METHOD" in C:\xampp\htdocs\sistem_rental_dvd\user\rent.php on line 146
+[12-Mar-2026 09:35:48 Europe/Berlin] PHP Warning:  Undefined array key "REQUEST_URI" in C:\xampp\htdocs\sistem_rental_dvd\inc\admin_sidebar.php on line 5
+[12-Mar-2026 09:35:48 Europe/Berlin] PHP Deprecated:  parse_url(): Passing null to parameter #1 ($url) of type string is deprecated in C:\xampp\htdocs\sistem_rental_dvd\inc\admin_sidebar.php on line 5
+[20-Mar-2026 12:38:38 Europe/Berlin] PHP Notice:  file_get_contents(): Content-type not specified assuming application/x-www-form-urlencoded in C:\xampp\htdocs\sistem_rental_dvd\user\rent.php on line 63
+[20-Mar-2026 12:38:39 Europe/Berlin] PHP Warning:  file_get_contents(https://api.twilio.com/2010-04-01/Accounts/YOUR_TWILIO_ACCOUNT_SID/Messages.json): Failed to open stream: HTTP request failed! HTTP/1.1 401 Unauthorized
+ in C:\xampp\htdocs\sistem_rental_dvd\user\rent.php on line 63
+[20-Mar-2026 12:43:00 Europe/Berlin] PHP Notice:  file_get_contents(): Content-type not specified assuming application/x-www-form-urlencoded in C:\xampp\htdocs\sistem_rental_dvd\user\rent.php on line 63
+[20-Mar-2026 12:43:00 Europe/Berlin] PHP Warning:  file_get_contents(https://api.twilio.com/2010-04-01/Accounts/YOUR_TWILIO_ACCOUNT_SID/Messages.json): Failed to open stream: HTTP request failed! HTTP/1.1 401 Unauthorized
+ in C:\xampp\htdocs\sistem_rental_dvd\user\rent.php on line 63
+[20-Mar-2026 12:45:12 Europe/Berlin] PHP Notice:  file_get_contents(): Content-type not specified assuming application/x-www-form-urlencoded in C:\xampp\htdocs\sistem_rental_dvd\user\rent.php on line 59
+[20-Mar-2026 12:45:12 Europe/Berlin] PHP Warning:  file_get_contents(https://api.twilio.com/2010-04-01/Accounts/YOUR_TWILIO_ACCOUNT_SID/Messages.json): Failed to open stream: HTTP request failed! HTTP/1.1 401 Unauthorized
+ in C:\xampp\htdocs\sistem_rental_dvd\user\rent.php on line 59
+[21-Mar-2026 23:22:07 Europe/Berlin] PHP Notice:  file_get_contents(): Content-type not specified assuming application/x-www-form-urlencoded in C:\xampp\htdocs\sistem_rental_dvd\user\rent.php on line 59
+[21-Mar-2026 23:22:07 Europe/Berlin] PHP Warning:  file_get_contents(https://api.twilio.com/2010-04-01/Accounts/YOUR_TWILIO_ACCOUNT_SID/Messages.json): Failed to open stream: HTTP request failed! HTTP/1.1 401 Unauthorized
+ in C:\xampp\htdocs\sistem_rental_dvd\user\rent.php on line 59
+[21-Mar-2026 23:30:41 Europe/Berlin] PHP Notice:  file_get_contents(): Content-type not specified assuming application/x-www-form-urlencoded in C:\xampp\htdocs\sistem_rental_dvd\user\rent.php on line 59
+[21-Mar-2026 23:30:42 Europe/Berlin] PHP Warning:  file_get_contents(https://api.twilio.com/2010-04-01/Accounts/YOUR_TWILIO_ACCOUNT_SID/Messages.json): Failed to open stream: HTTP request failed! HTTP/1.1 401 Unauthorized
+ in C:\xampp\htdocs\sistem_rental_dvd\user\rent.php on line 59
+[24-Mar-2026 04:04:34 Europe/Berlin] PHP Notice:  file_get_contents(): Content-type not specified assuming application/x-www-form-urlencoded in C:\xampp\htdocs\sistem_rental_dvd\user\rent.php on line 59
+[24-Mar-2026 04:04:35 Europe/Berlin] PHP Warning:  file_get_contents(https://api.twilio.com/2010-04-01/Accounts/YOUR_TWILIO_ACCOUNT_SID/Messages.json): Failed to open stream: HTTP request failed! HTTP/1.1 401 Unauthorized
+ in C:\xampp\htdocs\sistem_rental_dvd\user\rent.php on line 59
+[24-Mar-2026 04:25:09 Europe/Berlin] PHP Warning:  require_once(C:\xampp\htdocs\sistem_rental_dvd\inc/../../vendor/autoload.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\sistem_rental_dvd\inc\email_helper.php on line 7
+[24-Mar-2026 04:25:09 Europe/Berlin] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\sistem_rental_dvd\inc/../../vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\sistem_rental_dvd\inc\email_helper.php:7
+Stack trace:
+#0 C:\xampp\htdocs\sistem_rental_dvd\user\rent.php(29): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\sistem_rental_dvd\inc\email_helper.php on line 7
+[24-Mar-2026 04:28:36 Europe/Berlin] PHP Fatal error:  Cannot redeclare logNotification() (previously declared in C:\xampp\htdocs\sistem_rental_dvd\inc\email_helper.php:141) in C:\xampp\htdocs\sistem_rental_dvd\inc\whatsapp_helper.php on line 118
+[24-Mar-2026 04:35:17 Europe/Berlin] PHP Warning:  Constant EMAIL_TEST_MODE already defined in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 48
+[24-Mar-2026 04:35:17 Europe/Berlin] PHP Warning:  Constant BREVO_SMTP_HOST already defined in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 52
+[24-Mar-2026 04:35:17 Europe/Berlin] PHP Warning:  Constant BREVO_SMTP_PORT already defined in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 53
+[24-Mar-2026 04:35:17 Europe/Berlin] PHP Warning:  Constant BREVO_SMTP_USER already defined in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 54
+[24-Mar-2026 04:35:17 Europe/Berlin] PHP Warning:  Constant BREVO_SMTP_PASSWORD already defined in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 55
+[24-Mar-2026 04:35:17 Europe/Berlin] PHP Warning:  Constant BREVO_FROM_EMAIL already defined in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 56
+[24-Mar-2026 04:35:17 Europe/Berlin] PHP Warning:  Constant BREVO_FROM_NAME already defined in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 57
+[24-Mar-2026 04:35:17 Europe/Berlin] PHP Warning:  Constant EMAIL_TEST_MODE already defined in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 58
+[24-Mar-2026 04:35:17 Europe/Berlin] PHP Warning:  Constant EMAIL_TEST_LOG already defined in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 59
+[24-Mar-2026 04:35:55 Europe/Berlin] PHP Warning:  Constant BREVO_SMTP_HOST already defined in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 52
+[24-Mar-2026 04:35:55 Europe/Berlin] PHP Warning:  Constant BREVO_SMTP_PORT already defined in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 53
+[24-Mar-2026 04:35:55 Europe/Berlin] PHP Warning:  Constant BREVO_SMTP_USER already defined in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 54
+[24-Mar-2026 04:35:55 Europe/Berlin] PHP Warning:  Constant BREVO_SMTP_PASSWORD already defined in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 55
+[24-Mar-2026 04:35:55 Europe/Berlin] PHP Warning:  Constant BREVO_FROM_EMAIL already defined in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 56
+[24-Mar-2026 04:35:55 Europe/Berlin] PHP Warning:  Constant BREVO_FROM_NAME already defined in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 57
+[24-Mar-2026 04:35:55 Europe/Berlin] PHP Warning:  Constant EMAIL_TEST_MODE already defined in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 58
+[24-Mar-2026 04:35:55 Europe/Berlin] PHP Warning:  Constant EMAIL_TEST_LOG already defined in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 59
+[24-Mar-2026 04:36:01 Europe/Berlin] PHP Warning:  Constant BREVO_SMTP_HOST already defined in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 52
+[24-Mar-2026 04:36:01 Europe/Berlin] PHP Warning:  Constant BREVO_SMTP_PORT already defined in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 53
+[24-Mar-2026 04:36:01 Europe/Berlin] PHP Warning:  Constant BREVO_SMTP_USER already defined in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 54
+[24-Mar-2026 04:36:01 Europe/Berlin] PHP Warning:  Constant BREVO_SMTP_PASSWORD already defined in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 55
+[24-Mar-2026 04:36:01 Europe/Berlin] PHP Warning:  Constant BREVO_FROM_EMAIL already defined in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 56
+[24-Mar-2026 04:36:01 Europe/Berlin] PHP Warning:  Constant BREVO_FROM_NAME already defined in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 57
+[24-Mar-2026 04:36:01 Europe/Berlin] PHP Warning:  Constant EMAIL_TEST_MODE already defined in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 58
+[24-Mar-2026 04:36:01 Europe/Berlin] PHP Warning:  Constant EMAIL_TEST_LOG already defined in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 59
+[24-Mar-2026 05:32:21 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Cannot delete or update a parent row: a foreign key constraint fails (`rental_dvd`.`rentals`, CONSTRAINT `rentals_ibfk_1` FOREIGN KEY (`dvd_id`) REFERENCES `dvds` (`id`)) in C:\xampp\htdocs\sistem_rental_dvd\admin\manage_dvd.php:10
+Stack trace:
+#0 C:\xampp\htdocs\sistem_rental_dvd\admin\manage_dvd.php(10): mysqli_stmt_execute(Object(mysqli_stmt))
+#1 {main}
+  thrown in C:\xampp\htdocs\sistem_rental_dvd\admin\manage_dvd.php on line 10
+[29-Mar-2026 17:33:08 Europe/Berlin] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\xampp\htdocs\sistem_rental_dvd\inc\config.php:2) in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 94
+[01-Apr-2026 04:41:22 Europe/Berlin] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\xampp\htdocs\sistem_rental_dvd\inc\config.php:2) in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 92
+[01-Apr-2026 04:41:52 Europe/Berlin] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\xampp\htdocs\sistem_rental_dvd\inc\config.php:2) in C:\xampp\htdocs\sistem_rental_dvd\inc\config.php on line 94
